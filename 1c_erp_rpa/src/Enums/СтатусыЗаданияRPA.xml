@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="4b8568a1-9ae1-5e7d-ab2a-c57bd05e9352">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СтатусыЗаданияRPA" category="Ref"><xr:TypeId>a2e5107c-fbe5-5c80-98fb-e1ccfd9d6550</xr:TypeId><xr:ValueId>568cdbfe-0988-50ed-a80b-efec4a31728a</xr:ValueId></xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СтатусыЗаданияRPA" category="Manager"><xr:TypeId>7f61db65-8b06-5560-a762-b4456a8c3177</xr:TypeId><xr:ValueId>b7a672d8-7e2c-501e-9aaf-63ac26848184</xr:ValueId></xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СтатусыЗаданияRPA" category="List"><xr:TypeId>a434eb77-611b-551a-9d93-4c26ffec9a65</xr:TypeId><xr:ValueId>b7dbe84c-71dd-5f8a-8896-31b2120ac3e4</xr:ValueId></xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>СтатусыЗаданияRPA</Name>
+			<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Статусы задания RPA</v8:content></v8:item></Synonym>
+			<Comment/>
+			<UseStandardCommands>false</UseStandardCommands>
+			<StandardAttributes/>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="01625f27-3fae-5669-a218-e928f934e968">
+				<Properties>
+					<Name>КРасчету</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>К расчёту</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="239f82cf-f1f6-53b5-b774-4949d25f6576">
+				<Properties>
+					<Name>ВРаботе</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>В работе</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8bf92522-235b-52b5-950f-1ab83619df35">
+				<Properties>
+					<Name>Рассчитано</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Рассчитано</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a2f18050-0593-5819-b4f0-77d1549945f8">
+				<Properties>
+					<Name>ЧастичныйРасчет</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Частичный расчёт</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="b8bab8ee-5da6-5b23-808a-405bd5ab4add">
+				<Properties>
+					<Name>НетПодходящихВариантов</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Нет подходящих вариантов</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="709e0621-419c-57e9-aaed-6dfcd3ef3ffc">
+				<Properties>
+					<Name>ТребуетУточнения</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Требует уточнения</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="8bbda822-8fc0-53d3-a17e-95f14bba16d8">
+				<Properties>
+					<Name>Ошибка</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Ошибка</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="93165b2e-53d4-55ec-9bd1-09cd20577b8a">
+				<Properties>
+					<Name>Отменено</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Отменено</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

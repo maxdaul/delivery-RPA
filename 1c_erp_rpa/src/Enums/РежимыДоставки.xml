@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="8f0a2ca9-bc23-57c1-a546-7368a8454298">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.РежимыДоставки" category="Ref"><xr:TypeId>2c12a695-c36b-599f-8379-0f2c68324760</xr:TypeId><xr:ValueId>1c992abc-2631-5f4a-9610-739f4491e9bd</xr:ValueId></xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.РежимыДоставки" category="Manager"><xr:TypeId>dc3c3628-4c45-583a-9d5b-5618d72b7ee8</xr:TypeId><xr:ValueId>085d58bc-4765-5af0-88c1-26634a650f4e</xr:ValueId></xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.РежимыДоставки" category="List"><xr:TypeId>7d83b709-7f97-5b11-968b-a5b8cf02b997</xr:TypeId><xr:ValueId>04443c0b-4e5b-5d10-959b-65adc7e47ab1</xr:ValueId></xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>РежимыДоставки</Name>
+			<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Режимы доставки</v8:content></v8:item></Synonym>
+			<Comment/>
+			<UseStandardCommands>false</UseStandardCommands>
+			<StandardAttributes/>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="bf699a0d-d68c-5937-b5ab-fd63de9faab2">
+				<Properties>
+					<Name>ТерминалТерминал</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Терминал — Терминал</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="7e0da9ab-50f5-5636-a033-be1c8ecff1f9">
+				<Properties>
+					<Name>ТерминалАдрес</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Терминал — Адрес</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="ff0da1d6-9f5f-5177-836d-af26c6d57a90">
+				<Properties>
+					<Name>АдресТерминал</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Адрес — Терминал</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="f2b581ed-b760-51c9-b749-3cc2476daa0f">
+				<Properties>
+					<Name>АдресАдрес</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Адрес — Адрес</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Сравнение доставки</title>
+    <style>
+        body { margin: 0; background: #f5f6f7; color: #17252e; font: 1rem/1.5 system-ui, sans-serif; }
+        main { max-width: 62rem; margin: 3rem auto; padding: 0 1.25rem; }
+        a { color: #124963; }
+        h1 { margin-bottom: .5rem; }
+        .table { overflow-x: auto; margin: 1.5rem 0; background: white; }
+        table { width: 100%; min-width: 44rem; border-collapse: collapse; }
+        th, td { padding: .75rem; border-bottom: 1px solid #d6dde1; text-align: left; vertical-align: top; }
+        th { background: #e8eef0; }
+        .money { white-space: nowrap; }
+        .detail { display: block; font-size: .9rem; }
+    </style>
+</head>
+<body>
+    {% set result = item.payload %}
+    <main>
+        <a href="{{ url_for('index') }}">Панель оператора</a>
+        <h1>Сравнение доставки</h1>
+        <p>Заказ {{ result.order_number }}, версия {{ result.version }}.</p>
+        <p>{{ result.shipment.origin }} → {{ result.shipment.destination }}. {{ result.shipment.mode }}.</p>
+        <p><strong>{{ result.status }}</strong></p>
+        <p>{{ result.explanation }}</p>
+        {% if result.incomplete_reason %}<p>{{ result.incomplete_reason }}</p>{% endif %}
+        {% if not item.confirmed_at %}
+        <p>Ожидается подтверждение записи в 1С.</p>
+        {% elif item.code in ('STALE_VERSION', 'ORDER_CANCELLED') %}
+        <p>Расчёт сохранён в истории прежней версии.</p>
+        {% else %}
+        <p>Запись в 1С подтверждена.</p>
+        {% endif %}
+        {% if item.report_error %}<p>{{ item.report_error }}</p>{% endif %}
+        <div class="table">
+            <table>
+                <thead>
+                    <tr><th>Перевозчик</th><th>Тариф</th><th>Стоимость</th><th>Срок</th><th>Услуги</th><th>Исход</th></tr>
+                </thead>
+                <tbody>
+                    {% for row in result.rows %}
+                    <tr>
+                        <th scope="row">{{ carriers[row.carrier] }}</th>
+                        <td>{{ row.tariff or '—' }}</td>
+                        <td class="money">{{ row.amount | replace('.', ',') ~ ' ₽' if row.amount else '—' }}</td>
+                        <td>
+                            {% if row.days_from and row.days_to and row.days_from != row.days_to %}
+                            {{ row.days_from }}–{{ row.days_to }} {{ row.days_unit }}
+                            {% elif row.days_to or row.days_from %}
+                            {{ row.days_to or row.days_from }} {{ row.days_unit }}
+                            {% else %}—{% endif %}
+                        </td>
+                        <td>{% for service in row.services %}{{ services[service] }}{% if not loop.last %}, {% endif %}{% else %}—{% endfor %}</td>
+                        <td>{{ row.state }}{% if row.reason %}<span class="detail">{{ row.reason }}</span>{% endif %}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+<UsualGroup name="ГруппаШапка" id="16"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Основные сведения заказа</v8:content></v8:item></Title><Group>HorizontalIfPossible</Group><Representation>NormalSeparation</Representation><ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="17"/><ChildItems>
+<InputField name="Номер" id="1"><DataPath>Объект.Number</DataPath><ContextMenu name="НомерКонтекстноеМеню" id="2"/><ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/></InputField>
+<InputField name="Дата" id="4"><DataPath>Объект.Date</DataPath><ContextMenu name="ДатаКонтекстноеМеню" id="5"/><ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/></InputField>
+<InputField name="СтатусЗаказа" id="7"><DataPath>Объект.СтатусЗаказа</DataPath><ContextMenu name="СтатусЗаказаКонтекстноеМеню" id="8"/><ExtendedTooltip name="СтатусЗаказаРасширеннаяПодсказка" id="9"/></InputField>
+<CheckBoxField name="Отменен" id="10"><DataPath>Объект.Отменен</DataPath><CheckBoxType>Auto</CheckBoxType><ContextMenu name="ОтмененКонтекстноеМеню" id="11"/><ExtendedTooltip name="ОтмененРасширеннаяПодсказка" id="12"/></CheckBoxField>
+<CheckBoxField name="КРасчетуДоставки" id="13"><DataPath>Объект.КРасчетуДоставки</DataPath><CheckBoxType>Auto</CheckBoxType><ContextMenu name="КРасчетуДоставкиКонтекстноеМеню" id="14"/><ExtendedTooltip name="КРасчетуДоставкиРасширеннаяПодсказка" id="15"/></CheckBoxField>
+</ChildItems></UsualGroup>
+<UsualGroup name="ГруппаУчастники" id="30"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Контрагенты и ответственный</v8:content></v8:item></Title><Group>HorizontalIfPossible</Group><Representation>NormalSeparation</Representation><ExtendedTooltip name="ГруппаУчастникиРасширеннаяПодсказка" id="31"/><ChildItems>
+<InputField name="СкладОтправления" id="18"><DataPath>Объект.СкладОтправления</DataPath><ContextMenu name="СкладОтправленияКонтекстноеМеню" id="19"/><ExtendedTooltip name="СкладОтправленияРасширеннаяПодсказка" id="20"/><Events><Event name="OnChange">СкладОтправленияПриИзменении</Event></Events></InputField>
+<InputField name="Получатель" id="21"><DataPath>Объект.Получатель</DataPath><ContextMenu name="ПолучательКонтекстноеМеню" id="22"/><ExtendedTooltip name="ПолучательРасширеннаяПодсказка" id="23"/><Events><Event name="OnChange">ПолучательПриИзменении</Event></Events></InputField>
+<InputField name="Ответственный" id="24"><DataPath>Объект.Ответственный</DataPath><ContextMenu name="ОтветственныйКонтекстноеМеню" id="25"/><ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="26"/></InputField>
+<InputField name="ВыбранныйПеревозчикВЗаказе" id="27"><DataPath>Объект.ВыбранныйПеревозчикВЗаказе</DataPath><ContextMenu name="ВыбранныйПеревозчикВЗаказеКонтекстноеМеню" id="28"/><ExtendedTooltip name="ВыбранныйПеревозчикВЗаказеРасширеннаяПодсказка" id="29"/></InputField>
+</ChildItems></UsualGroup>
+<UsualGroup name="ГруппаДоставка" id="84"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Параметры доставки и груза</v8:content></v8:item></Title><Group>Vertical</Group><Representation>NormalSeparation</Representation><ExtendedTooltip name="ГруппаДоставкаРасширеннаяПодсказка" id="85"/><ChildItems>
+<UsualGroup name="ГруппаРежимДата" id="44"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Режим и дата</v8:content></v8:item></Title><Group>HorizontalIfPossible</Group><Representation>None</Representation><ExtendedTooltip name="ГруппаРежимДатаРасширеннаяПодсказка" id="45"/><ChildItems>
+<InputField name="ПлановаяДатаОтправки" id="32"><DataPath>Объект.ПлановаяДатаОтправки</DataPath><ContextMenu name="ПлановаяДатаОтправкиКонтекстноеМеню" id="33"/><ExtendedTooltip name="ПлановаяДатаОтправкиРасширеннаяПодсказка" id="34"/></InputField>
+<InputField name="РежимДоставки" id="35"><DataPath>Объект.РежимДоставки</DataPath><ContextMenu name="РежимДоставкиКонтекстноеМеню" id="36"/><ExtendedTooltip name="РежимДоставкиРасширеннаяПодсказка" id="37"/></InputField>
+<InputField name="ОценочнаяСтоимость" id="38"><DataPath>Объект.ОценочнаяСтоимость</DataPath><ContextMenu name="ОценочнаяСтоимостьКонтекстноеМеню" id="39"/><ExtendedTooltip name="ОценочнаяСтоимостьРасширеннаяПодсказка" id="40"/></InputField>
+<InputField name="РежимСтрахования" id="41"><DataPath>Объект.РежимСтрахования</DataPath><ContextMenu name="РежимСтрахованияКонтекстноеМеню" id="42"/><ExtendedTooltip name="РежимСтрахованияРасширеннаяПодсказка" id="43"/></InputField>
+</ChildItems></UsualGroup>
+<UsualGroup name="ГруппаМаршрут" id="68"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Маршрут</v8:content></v8:item></Title><Group>HorizontalIfPossible</Group><Representation>None</Representation><ExtendedTooltip name="ГруппаМаршрутРасширеннаяПодсказка" id="69"/><ChildItems>
+<UsualGroup name="ГруппаОткуда" id="55"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Отправление</v8:content></v8:item></Title><Group>Vertical</Group><Representation>None</Representation><ExtendedTooltip name="ГруппаОткудаРасширеннаяПодсказка" id="56"/><ChildItems>
+<InputField name="ПунктОтправления" id="46"><DataPath>Объект.ПунктОтправления</DataPath><ContextMenu name="ПунктОтправленияКонтекстноеМеню" id="47"/><ExtendedTooltip name="ПунктОтправленияРасширеннаяПодсказка" id="48"/></InputField>
+<InputField name="РегионОтправления" id="49"><DataPath>Объект.РегионОтправления</DataPath><ContextMenu name="РегионОтправленияКонтекстноеМеню" id="50"/><ExtendedTooltip name="РегионОтправленияРасширеннаяПодсказка" id="51"/></InputField>
+<InputField name="АдресИлиТерминалОтправления" id="52"><DataPath>Объект.АдресИлиТерминалОтправления</DataPath><ContextMenu name="АдресИлиТерминалОтправленияКонтекстноеМеню" id="53"/><ExtendedTooltip name="АдресИлиТерминалОтправленияРасширеннаяПодсказка" id="54"/></InputField>
+</ChildItems></UsualGroup>
+<UsualGroup name="ГруппаКуда" id="66"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Получение</v8:content></v8:item></Title><Group>Vertical</Group><Representation>None</Representation><ExtendedTooltip name="ГруппаКудаРасширеннаяПодсказка" id="67"/><ChildItems>
+<InputField name="ПунктПолучения" id="57"><DataPath>Объект.ПунктПолучения</DataPath><ContextMenu name="ПунктПолученияКонтекстноеМеню" id="58"/><ExtendedTooltip name="ПунктПолученияРасширеннаяПодсказка" id="59"/></InputField>
+<InputField name="РегионПолучения" id="60"><DataPath>Объект.РегионПолучения</DataPath><ContextMenu name="РегионПолученияКонтекстноеМеню" id="61"/><ExtendedTooltip name="РегионПолученияРасширеннаяПодсказка" id="62"/></InputField>
+<InputField name="АдресИлиТерминалПолучения" id="63"><DataPath>Объект.АдресИлиТерминалПолучения</DataPath><ContextMenu name="АдресИлиТерминалПолученияКонтекстноеМеню" id="64"/><ExtendedTooltip name="АдресИлиТерминалПолученияРасширеннаяПодсказка" id="65"/></InputField>
+</ChildItems></UsualGroup>
+</ChildItems></UsualGroup>
+<UsualGroup name="ГруппаГруз" id="82"><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Характер груза</v8:content></v8:item></Title><Group>HorizontalIfPossible</Group><Representation>None</Representation><ExtendedTooltip name="ГруппаГрузРасширеннаяПодсказка" id="83"/><ChildItems>
+<InputField name="ХарактерГруза" id="70"><DataPath>Объект.ХарактерГруза</DataPath><ContextMenu name="ХарактерГрузаКонтекстноеМеню" id="71"/><ExtendedTooltip name="ХарактерГрузаРасширеннаяПодсказка" id="72"/></InputField>
+<CheckBoxField name="Хрупкость" id="73"><DataPath>Объект.Хрупкость</DataPath><CheckBoxType>Auto</CheckBoxType><ContextMenu name="ХрупкостьКонтекстноеМеню" id="74"/><ExtendedTooltip name="ХрупкостьРасширеннаяПодсказка" id="75"/></CheckBoxField>
+<InputField name="СпецУсловияГруза" id="76"><DataPath>Объект.СпецУсловияГруза</DataPath><ContextMenu name="СпецУсловияГрузаКонтекстноеМеню" id="77"/><ExtendedTooltip name="СпецУсловияГрузаРасширеннаяПодсказка" id="78"/></InputField>
+<InputField name="Комментарий" id="79"><DataPath>Объект.Комментарий</DataPath><ContextMenu name="КомментарийКонтекстноеМеню" id="80"/><ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="81"/></InputField>
+</ChildItems></UsualGroup>
+</ChildItems></UsualGroup>
+<Button name="КнопкаСоздатьЗаданиеRPA" id="86"><Type>UsualButton</Type><CommandName>Form.Command.СоздатьЗаданиеRPA</CommandName><ExtendedTooltip name="КнопкаСоздатьЗаданиеRPAРасширеннаяПодсказка" id="87"/></Button>
+<Table name="Товары" id="88"><DataPath>Объект.Товары</DataPath><ContextMenu name="ТоварыКонтекстноеМеню" id="89"/><AutoCommandBar name="ТоварыКоманднаяПанель" id="90"/><ExtendedTooltip name="ТоварыРасширеннаяПодсказка" id="91"/><SearchStringAddition name="ТоварыСтрокаПоиска" id="92"><AdditionSource><Item>Товары</Item><Type>SearchStringRepresentation</Type></AdditionSource><ContextMenu name="ТоварыСтрокаПоискаКонтекстноеМеню" id="93"/><ExtendedTooltip name="ТоварыСтрокаПоискаРасширеннаяПодсказка" id="94"/></SearchStringAddition><ViewStatusAddition name="ТоварыСостояниеПросмотра" id="95"><AdditionSource><Item>Товары</Item><Type>ViewStatusRepresentation</Type></AdditionSource><ContextMenu name="ТоварыСостояниеПросмотраКонтекстноеМеню" id="96"/><ExtendedTooltip name="ТоварыСостояниеПросмотраРасширеннаяПодсказка" id="97"/></ViewStatusAddition><SearchControlAddition name="ТоварыУправлениеПоиском" id="98"><AdditionSource><Item>Товары</Item><Type>SearchControl</Type></AdditionSource><ContextMenu name="ТоварыУправлениеПоискомКонтекстноеМеню" id="99"/><ExtendedTooltip name="ТоварыУправлениеПоискомРасширеннаяПодсказка" id="100"/></SearchControlAddition><ChildItems>
+<InputField name="ТоварыНоменклатура" id="101"><DataPath>Объект.Товары.Номенклатура</DataPath><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Номенклатура</v8:content></v8:item></Title><ContextMenu name="ТоварыНоменклатураКонтекстноеМеню" id="102"/><ExtendedTooltip name="ТоварыНоменклатураРасширеннаяПодсказка" id="103"/></InputField>
+<InputField name="ТоварыКоличество" id="104"><DataPath>Объект.Товары.Количество</DataPath><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Количество</v8:content></v8:item></Title><ContextMenu name="ТоварыКоличествоКонтекстноеМеню" id="105"/><ExtendedTooltip name="ТоварыКоличествоРасширеннаяПодсказка" id="106"/></InputField>
+<InputField name="ТоварыУпаковкаОписание" id="107"><DataPath>Объект.Товары.УпаковкаОписание</DataPath><Title><v8:item><v8:lang>ru</v8:lang><v8:content>Описание упаковки</v8:content></v8:item></Title><ContextMenu name="ТоварыУпаковкаОписаниеКонтекстноеМеню" id="108"/><ExtendedTooltip name="ТоварыУпаковкаОписаниеРасширеннаяПодсказка" id="109"/></InputField>
+</ChildItems></Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type><v8:Type>cfg:DocumentObject.ЗаказКлиента</v8:Type></Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СоздатьЗаданиеRPA" id="1">
+			<Title><v8:item><v8:lang>ru</v8:lang><v8:content>Создать / обновить задание RPA</v8:content></v8:item></Title>
+			<Action>СоздатьЗаданиеRPA</Action>
+		</Command>
+	</Commands>
+</Form>

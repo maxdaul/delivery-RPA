@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="5402ed6f-a713-54f3-a03d-624a31f2c09e">
+		<Name>ДеловыеЛинии</Name>
+		<Code>DL</Code>
+		<Description>Деловые Линии</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="a5ba1d4d-ac77-5a37-9dc6-6b30164c61b4">
+		<Name>ПЭК</Name>
+		<Code>PEK</Code>
+		<Description>ПЭК</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="6c6177ae-ee60-5936-8715-0a052e3b1ac1">
+		<Name>БайкалСервис</Name>
+		<Code>BAIKAL</Code>
+		<Description>Байкал Сервис</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

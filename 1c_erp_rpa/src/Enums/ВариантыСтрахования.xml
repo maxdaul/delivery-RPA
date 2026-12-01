@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="33f89ad8-e6ec-5a65-936f-27e9b59c5928">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВариантыСтрахования" category="Ref"><xr:TypeId>725f265e-e639-5719-8641-7157678d0956</xr:TypeId><xr:ValueId>605454eb-8d22-5432-9003-02ceca2eb6b6</xr:ValueId></xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВариантыСтрахования" category="Manager"><xr:TypeId>e553ea54-3377-5ab7-914a-c27d1f2732b5</xr:TypeId><xr:ValueId>2485b7c0-0415-5a25-869a-9899c5b076e9</xr:ValueId></xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВариантыСтрахования" category="List"><xr:TypeId>de6ba160-c6a2-5a74-ac24-393dd0ce957b</xr:TypeId><xr:ValueId>9d370b2f-6649-5a79-a0c4-5b01a3f2cb2e</xr:ValueId></xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>ВариантыСтрахования</Name>
+			<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Варианты страхования</v8:content></v8:item></Synonym>
+			<Comment/>
+			<UseStandardCommands>false</UseStandardCommands>
+			<StandardAttributes/>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="9734978b-9762-5183-aa43-2c721e056066">
+				<Properties>
+					<Name>НеТребуется</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Не требуется</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="dc9c30a5-535f-50a8-8958-99adc368cae2">
+				<Properties>
+					<Name>Обязательное</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Обязательное</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6275d115-f96f-5921-adcc-e4a05563d3e7">
+				<Properties>
+					<Name>ПоОценочнойСтоимости</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>По оценочной стоимости</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

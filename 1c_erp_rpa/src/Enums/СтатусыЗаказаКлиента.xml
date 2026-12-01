@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Enum uuid="3c552797-c065-51ef-98fa-5b269a33e9d3">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СтатусыЗаказаКлиента" category="Ref"><xr:TypeId>400abb32-bb0e-5509-a333-df73466a4d80</xr:TypeId><xr:ValueId>ce4948df-659b-5c07-8f56-8624483080b0</xr:ValueId></xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СтатусыЗаказаКлиента" category="Manager"><xr:TypeId>d1f29deb-91c2-5bd3-a560-510551c14b72</xr:TypeId><xr:ValueId>1edbdfd4-9610-5b08-adc0-ea7a5881ae36</xr:ValueId></xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СтатусыЗаказаКлиента" category="List"><xr:TypeId>169b55dd-6590-5317-bc3b-cb8980c7219e</xr:TypeId><xr:ValueId>b9e08a9a-a772-5bb5-88f3-f7b94a64f5b5</xr:ValueId></xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>СтатусыЗаказаКлиента</Name>
+			<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Статусы заказа клиента</v8:content></v8:item></Synonym>
+			<Comment/>
+			<UseStandardCommands>false</UseStandardCommands>
+			<StandardAttributes/>
+			<Characteristics/>
+			<QuickChoice>true</QuickChoice>
+			<ChoiceMode>BothWays</ChoiceMode>
+			<DefaultListForm/>
+			<DefaultChoiceForm/>
+			<AuxiliaryListForm/>
+			<AuxiliaryChoiceForm/>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+			<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="0bddcbb7-d605-52e6-bc64-588c6b143572">
+				<Properties>
+					<Name>КВыполнению</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>К выполнению</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="6c2bb3e0-fe37-5d37-8690-25b9996d95b3">
+				<Properties>
+					<Name>ВОтгрузке</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>В отгрузке</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="a11644cc-6883-5b2f-b404-84cebda9cae5">
+				<Properties>
+					<Name>Отменен</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Отменён</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="50c5edab-d4ef-592e-981a-d32738a8a99f">
+				<Properties>
+					<Name>Закрыт</Name>
+					<Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Закрыт</v8:content></v8:item></Synonym>
+					<Comment/>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

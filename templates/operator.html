@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Расчёт доставки</title>
+    <style>
+        body { margin: 0; background: #f5f6f7; color: #17252e; font: 1rem/1.5 system-ui, sans-serif; }
+        main { max-width: 46rem; margin: 4rem auto; padding: 0 1.25rem; }
+        h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 1.5rem; }
+        dl { background: white; border: 1px solid #d6dde1; padding: 1.25rem; }
+        dt { font-weight: 650; }
+        dd { margin: .25rem 0 1rem; }
+        dd:last-child { margin-bottom: 0; }
+        button { padding: .65rem 1rem; background: #124963; color: white; border: 0; font: inherit; cursor: pointer; }
+        button:focus-visible { outline: 2px solid #124963; outline-offset: 3px; }
+        .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+        .jobs { list-style: none; padding: 0; background: white; }
+        .jobs li { padding: 1rem; border-bottom: 1px solid #d6dde1; }
+        .jobs form { display: inline-block; margin: .5rem 0 0 .5rem; }
+        a { color: #124963; }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Расчёт доставки</h1>
+        <dl>
+            <dt>Координатор</dt>
+            <dd id="coordinator-status">{{ coordinator_status }}</dd>
+            <dt>Готовность стенда</dt>
+            {% if missing %}
+            <dd>Заполните {{ missing | join(', ') }} в файле настроек.</dd>
+            {% else %}
+            <dd>Пути к 1С и папке отчётов заданы.</dd>
+            {% endif %}
+            <dt>Ежедневный запуск</dt>
+            <dd>{{ schedule_time }}, {{ timezone }}<br><span id="schedule-status">{{ schedule_status }}</span></dd>
+            {% if last_run %}
+            <dt>Последний запуск</dt>
+            <dd>
+                {{ last_run.id }}
+                {% if last_run.summary and last_run.summary.message %}<br>{{ last_run.summary.message }}{% endif %}
+                {% if last_run.summary and 'processed' in last_run.summary %}
+                <br>Заказов обработано {{ last_run.summary.processed }}, полных расчётов {{ last_run.summary.complete }},
+                частичных {{ last_run.summary.partial }}, ошибок {{ last_run.summary.error }}.
+                {% endif %}
+            </dd>
+            {% endif %}
+        </dl>
+        <div class="actions">
+            <form action="{{ url_for('start_run') }}" method="post">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+                <button type="submit">Запустить</button>
+            </form>
+            <form action="{{ url_for('stop_run') }}" method="post">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+                <button type="submit">Остановить после текущего заказа</button>
+            </form>
+        </div>
+        {% if message and message != coordinator_status %}
+        <p role="status">{{ message }}</p>
+        {% endif %}
+        {% if pending_notices %}
+        <h2>Уведомления</h2>
+        <p>Ожидают отправки {{ pending_notices }}.</p>
+        <form action="{{ url_for('retry_notices') }}" method="post">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+            <button type="submit">Повторить отправку</button>
+        </form>
+        {% endif %}
+        <h2>Задания и результаты</h2>
+        {% if jobs %}
+        <ul class="jobs">
+            {% for job in jobs %}
+            <li>
+                {{ job.order_id }}, версия {{ job.version }}
+                {% if job.has_result %}<a href="{{ url_for('result', calculation_id=job.calculation_id) }}">Открыть сравнение</a>{% endif %}
+                {% if job.status in ('written', 'needs_clarification') %}
+                <form action="{{ url_for('repeat_job', job_id=job.job_id) }}" method="post">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+                    <button type="submit">Повторить выбранное задание</button>
+                </form>
+                {% endif %}
+            </li>
+            {% endfor %}
+        </ul>
+        {% else %}
+        <p>Сохранённых заданий пока нет.</p>
+        {% endif %}
+    </main>
+    <script>
+        let run = {{ last_run | tojson }};
+        window.setInterval(async () => {
+            try {
+                const response = await fetch({{ url_for('status') | tojson }});
+                if (!response.ok) return;
+                const state = await response.json();
+                document.querySelector('#coordinator-status').textContent = state.coordinator;
+                document.querySelector('#schedule-status').textContent = state.schedule;
+                if (state.last_run?.id !== run?.id || state.last_run?.status !== run?.status) {
+                    window.location.reload();
+                }
+            } catch (_) {
+                // При кратком перерыве соединения следующая проверка повторит запрос.
+            }
+        }, 5000);
+    </script>
+</body>
+</html>
